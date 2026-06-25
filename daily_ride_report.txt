@@ -1,0 +1,12 @@
+DAILY RIDE REPORT
+========================================
+
+Passenger : Satyajit
+Vehicle   : Standard
+Distance  : 15.0 km
+Time      : Evening
+Fare      : ₹337.5
+-----------------------------------
+
+Total Trips : 1
+Total Revenue : ₹337.5
